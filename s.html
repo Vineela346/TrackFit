@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7-Day Spin Class Plan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="s.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <h1>7-Day Spin Class Plan</h1>
+    <p>Boost your endurance, burn calories, and have fun with this 7-day spin class challenge!</p>
+  </header>
+
+  <!-- Navigation Tabs for Days -->
+  <nav class="tabs">
+    <button class="tab active" data-day="1">Day 1</button>
+    <button class="tab locked" data-day="2" disabled>Day 2</button>
+    <button class="tab locked" data-day="3" disabled>Day 3</button>
+    <button class="tab locked" data-day="4" disabled>Day 4</button>
+    <button class="tab locked" data-day="5" disabled>Day 5</button>
+    <button class="tab locked" data-day="6" disabled>Day 6</button>
+    <button class="tab locked" data-day="7" disabled>Day 7</button>
+  </nav>
+
+  <!-- Workout Content -->
+  <section id="workout-content" class="workout-content">
+    <!-- Day 1 Content -->
+    <div class="workout-day active" data-day="1">
+      <h2 class="day-heading">Day 1: Endurance Ride</h2>
+      <p class="day-description">Kick off your journey with a steady endurance ride to build stamina and cardiovascular health.</p>
+      <ul class="key-exercises">
+        <li>Warm-Up: Easy Pedaling (5 min)</li>
+        <li>Steady-State Cycling (20 min)</li>
+        <li>Cool-Down: Slow Pedaling (5 min)</li>
+      </ul>
+      <iframe id="video-day-1" width="560" height="315" src="https://www.youtube.com/embed/V-HmspieYjE" frameborder="0" allowfullscreen></iframe>
+      <div><button onclick="goBack()" class="back-button">Back to Workouts</button></div>
+    </div>
+
+    <!-- Day 2 Content -->
+    <div class="workout-day" data-day="2">
+      <h2 class="day-heading">Day 2: Interval Training</h2>
+      <p class="day-description">Boost your power output with high-intensity interval training sessions.</p>
+      <ul class="key-exercises">
+        <li>Warm-Up: Easy Pedaling (5 min)</li>
+        <li>Sprints: 30s high-intensity, 1 min rest (15 min)</li>
+        <li>Cool-Down: Slow Pedaling (5 min)</li>
+      </ul>
+      <iframe id="video-day-2" width="560" height="315" src="https://www.youtube.com/embed/vu3gsiA1KLs" frameborder="0" allowfullscreen></iframe>
+      <div><button onclick="goBack()" class="back-button">Back to Workouts</button></div>
+    </div>
+
+    <!-- Add similar divs for Day 3 to Day 7 -->
+    <div class="workout-day" data-day="3">
+      <h2 class="day-heading">Day 3: Climbing Challenge</h2>
+      <p class="day-description">Simulate hill climbs and build lower body strength in this challenging ride.</p>
+      <ul class="key-exercises">
+        <li>Warm-Up: Easy Pedaling (5 min)</li>
+        <li>Seated and Standing Climbs (20 min)</li>
+        <li>Cool-Down: Slow Pedaling (5 min)</li>
+      </ul>
+      <iframe id="video-day-3" width="560" height="315" src="https://www.youtube.com/embed/fZ8G-DurJ_U" frameborder="0" allowfullscreen></iframe>
+      <div><button onclick="goBack()" class="back-button">Back to Workouts</button></div>
+    </div>
+  </section>
+
+  <script src="s.js"></script>
+</body>
+</html>

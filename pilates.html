@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7-Day Pilates Plan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="pilates.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <h1>7-Day Pilates Workout Plan</h1>
+    <p>Strengthen your core, improve flexibility, and find your flow with Pilates.</p>
+  </header>
+
+  <!-- Navigation Tabs for Days -->
+  <nav class="tabs">
+    <button class="tab active" data-day="1">Day 1</button>
+    <button class="tab locked" data-day="2" disabled>Day 2</button>
+    <button class="tab locked" data-day="3" disabled>Day 3</button>
+    <button class="tab locked" data-day="4" disabled>Day 4</button>
+    <button class="tab locked" data-day="5" disabled>Day 5</button>
+    <button class="tab locked" data-day="6" disabled>Day 6</button>
+    <button class="tab locked" data-day="7" disabled>Day 7</button>
+  </nav>
+
+  <!-- Workout Content -->
+  <section id="workout-content" class="workout-content">
+    <!-- Day 1 Content -->
+    <div class="workout-day active" data-day="1">
+      <h2 class="day-heading">Day 1: Core Connection</h2>
+      <p class="day-description">Engage your core and activate your powerhouse to begin your Pilates journey.</p>
+      <ul class="key-poses">
+        <li>The Hundred</li>
+        <li>Roll-Up</li>
+        <li>Leg Circles</li>
+      </ul>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/zv7kSlx7mqE" frameborder="0" allowfullscreen></iframe>
+      <div><button onclick="goBack()" class="back-button">Back to Workouts</button></div>
+    </div>
+
+    <!-- Day 2 Content -->
+    <div class="workout-day" data-day="2">
+      <h2 class="day-heading">Day 2: Lower Body Strength</h2>
+      <p class="day-description">Tone and strengthen your legs, hips, and glutes with targeted movements.</p>
+      <ul class="key-poses">
+        <li>Side-Lying Leg Lifts</li>
+        <li>Shoulder Bridge</li>
+        <li>Frog Kicks</li>
+      </ul>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/pvlPdarNgx4" frameborder="0" allowfullscreen></iframe>
+      <div><button onclick="goBack()" class="back-button">Back to Workouts</button></div>
+    </div>
+
+    <!-- Add similar structure for Day 3 to Day 7 -->
+  </section>
+
+  <script src="pilates.js"></script>
+</body>
+</html>

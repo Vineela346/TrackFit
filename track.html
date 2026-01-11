@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Your Health</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="track.css">
+</head>
+<body>
+  <div class="track-container">
+    <h1 class="track-title">Daily Health Tracker</h1>
+
+    <!-- Input Form -->
+    <form id="track-form">
+      <h2>Enter Your Data</h2>
+
+      <div class="form-group">
+        <label for="height">Height (cm)</label>
+        <input type="number" id="height" placeholder="Enter your height" required>
+      </div>
+
+      <div class="form-group">
+        <label for="weight">Weight (kg)</label>
+        <input type="number" id="weight" placeholder="Enter your weight" required>
+      </div>
+
+      <div class="form-group">
+        <label for="gender">Gender</label>
+        <select id="gender" required>
+          <option value="" disabled selected>Select your gender</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="age">Age</label>
+        <input type="number" id="age" placeholder="Enter your age" required>
+      </div>
+
+      <div class="form-group">
+        <label for="bp">Blood Pressure (e.g., 120/80)</label>
+        <input type="text" id="bp" placeholder="Enter your BP" required>
+      </div>
+
+      <div class="form-group">
+        <label for="steps">Step Count</label>
+        <input type="number" id="steps" placeholder="Enter step count" required>
+      </div>
+
+      <div class="form-group">
+        <label for="heart-rate">Heart Rate (bpm)</label>
+        <input type="number" id="heart-rate" placeholder="Enter heart rate" required>
+      </div>
+
+      <div class="form-group">
+        <label for="glucose">Glucose Levels (mg/dL)</label>
+        <input type="number" id="glucose" placeholder="Enter glucose level" required>
+      </div>
+
+      <div class="form-group">
+        <label for="calories">Calories Consumed</label>
+        <input type="number" id="calories" placeholder="Enter calories consumed" required>
+      </div>
+
+      <div class="form-group">
+        <label for="workout">Workout Type</label>
+        <input type="text" id="workout" placeholder="e.g., Running, Yoga" required>
+      </div>
+
+      <div class="form-group">
+        <label for="time">Workout Duration (minutes)</label>
+        <input type="number" id="time" placeholder="Enter workout duration" required>
+      </div>
+
+      <div class="form-group">
+        <label for="goal">Your Goal</label>
+        <select id="goal" required>
+          <option value="" disabled selected>Select your goal</option>
+          <option value="Weight Loss">Weight Loss</option>
+          <option value="Weight Gain">Weight Gain</option>
+          <option value="Maintain Weight">Maintain Weight</option>
+          <option value="Build Muscle">Build Muscle</option>
+          <option value="Improve Stamina">Improve Stamina</option>
+        </select>
+      </div>
+
+      <button type="button" id="submit-btn" class="submit-button">Submit</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById("submit-btn").addEventListener("click", function () {
+      let formData = {
+        height: document.getElementById("height").value,
+        weight: document.getElementById("weight").value,
+        gender: document.getElementById("gender").value,
+        age: document.getElementById("age").value,
+        bp: document.getElementById("bp").value,
+        steps: document.getElementById("steps").value,
+        heartRate: document.getElementById("heart-rate").value,
+        glucose: document.getElementById("glucose").value,
+        calories: document.getElementById("calories").value,
+        workout: document.getElementById("workout").value,
+        time: document.getElementById("time").value,
+        goal: document.getElementById("goal").value
+      };
+
+      localStorage.setItem("healthData", JSON.stringify(formData));
+      window.location.href = "ana.html";
+    });
+  </script>
+</body>
+</html>

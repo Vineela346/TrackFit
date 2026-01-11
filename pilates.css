@@ -1,0 +1,98 @@
+/* General Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #F9F9F9;
+  color: #280003; /* Dark Maroon */
+}
+
+/* Header Section */
+.header {
+  text-align: center;
+  background-color: #280003;
+  color: #FFFFFF;
+  padding: 20px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.header p {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+/* Tabs Styling */
+.tabs {
+  display: flex;
+  justify-content: center;
+  background-color: #FFFFFF;
+  padding: 10px 0;
+}
+
+.tab {
+  background: none;
+  border: none;
+  margin: 0 10px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  color: #333;
+}
+
+.tab.active {
+  color: #FFFFFF;
+  background-color: #EF476F;
+}
+
+.tab.completed {
+  background-color: #28A745; /* Green for completed */
+  color: #FFFFFF;
+}
+
+.tab.locked {
+  color: #A9A9A9;
+  cursor: not-allowed;
+}
+
+/* Workout Content */
+.workout-content {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.workout-day {
+  display: none;
+}
+
+.workout-day.active {
+  display: block;
+}
+
+/* Key Poses Styling */
+.key-poses {
+  margin-top: 20px;
+  color: #280003;
+  font-weight: bold;
+}
+
+/* Back Button */
+.back-button {
+  background-color: #EF476F;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+.back-button:hover {
+  background-color: #D03556;
+  transition: background-color 0.3s ease;
+}

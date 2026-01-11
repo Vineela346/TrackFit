@@ -1,0 +1,464 @@
+:root {
+    --navbar-bg-color: #6c757d; /* Original gray for navbar */
+    --scroll-bg-color: #ffffff; /* White for navbar on scroll */
+    --text-color-white: #ffffff; /* White text */
+    --text-color-black: #000000; /* Black text */
+    --button-outline-color: #ffffff; /* White outline for buttons */
+    --button-fill-color: #8D8D91; /* New soft gray for buttons */
+    --overlay-color: rgba(203, 203, 205, 0.2); /* Soft gray background color with slight transparency */
+  }
+  
+  /* Home Section */
+  .background_home {
+    height: 100vh;
+    background: linear-gradient(
+        var(--overlay-color), 
+        var(--overlay-color)
+      ), 
+      url('john-arano-h4i9G-de7Po-unsplash.jpg') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-color-white); /* White text for all content */
+  }
+  
+  .background_home::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--overlay-color); /* Overlay for blending */
+    z-index: 1;
+  }
+  
+  #home {
+    position: relative;
+    z-index: 2; /* Ensures content stays above the overlay */
+  }
+  
+  .home_heading {
+    font-size: 3.5rem; /* Larger font size */
+    font-weight: 800; /* Bold heading */
+    color: var(--text-color-white); /* White text */
+  }
+  
+  .tag_line {
+    font-size: 1.8rem; /* Larger tagline font size */
+    font-weight: 400;
+    color: var(--text-color-white); /* White text */
+  }
+  
+  /* Buttons */
+  .buttons-right, .buttons-left {
+    padding: 14px 30px;
+    font-size: 1.2rem; /* Larger button text */
+    font-weight: bold; /* Bold button text */
+    border: 2px solid var(--button-outline-color); /* White outline */
+    background-color:#000000;
+        color: var(--button-outline-color); /* White text */
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 10px;
+    
+  }
+  
+  .buttons-right:hover, .buttons-left:hover {
+    background-color: var(--button-outline-color); /* White fill on hover */
+    color: var(--button-fill-color); /* Soft gray text on hover */
+    transform: scale(1.05); /* Slight zoom effect */
+  }
+  .navbar .navbar-brand {
+    font-size: 1.8rem; /* Larger font size for TrackFit */
+    font-weight: bold; /* Bold font for branding */
+    color: var(--text-color-white); /* Change TrackFit color to white */
+    transition: color 0.3s ease;
+  }
+  
+  .navbar.scrolled .navbar-brand {
+    color: var(--text-color-black); /* Black color on scroll */
+  }
+/* Navbar Brand and Elements Height */
+.navbar {
+    background-color: var(--navbar-bg-color); /* Gray background */
+    color: var(--text-color-white); /* White text */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex; /* Ensures consistent alignment */
+    align-items: center; /* Vertically center all elements */
+    height: 70px; /* Set consistent height for the navbar */
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .navbar .navbar-brand {
+    font-size: 1.8rem; /* Larger font size for TrackFit */
+    font-weight: bold; /* Bold font for branding */
+    color: var(--text-color-white); /* White color for TrackFit */
+    line-height: 70px; /* Matches the navbar height for alignment */
+    transition: color 0.3s ease;
+  }
+  
+  .navbar .nav-link {
+    font-size: 1.2rem; /* Increased font size for navbar elements */
+    font-weight: 500; /* Slightly bold for better visibility */
+    color: var(--text-color-white); /* White text */
+    line-height: 70px; /* Matches the navbar height for alignment */
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+    text-decoration: none; /* Removes underline by default */
+  }
+  
+  .navbar .nav-link:hover {
+    text-decoration: underline; /* Underline effect on hover */
+  }
+  
+  .navbar.scrolled {
+    background-color: var(--scroll-bg-color); /* White background */
+    color: var(--text-color-black); /* Black text */
+  }
+  
+  .navbar.scrolled .navbar-brand {
+    color: var(--text-color-black); /* Black color for TrackFit on scroll */
+  }
+  
+  .navbar.scrolled .nav-link {
+    color: var(--text-color-black); /* Black text for links on scroll */
+  }
+/* Buttons */
+.buttons-right, .buttons-left {
+    padding: 12px 25px; /* Button size */
+    font-size: 1rem; /* Adjust font size */
+    font-weight: bold; /* Bold button text */
+    border: 2px solid var(--button-outline-color); /* White outline */
+    border-radius: 5px; /* Rectangle button with slight rounded corners */
+    background-color: #000000; /* New background color */
+    color: var(--button-outline-color); /* White text */
+    cursor: pointer;
+    margin: 10px;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+  }
+  
+  .buttons-right:hover, .buttons-left:hover {
+    background-color: var(--button-outline-color); /* White background on hover */
+    color: #78787D; /* Gray text on hover */
+    transform: scale(1.05); /* Adds slight zoom effect on hover */
+  }
+  /* Navbar Styles */
+.navbar {
+    background-color: var(--navbar-bg-color); /* Gray background initially */
+    color: var(--text-color-white); /* White text initially */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .navbar .navbar-brand, 
+  .navbar .nav-link {
+    color: var(--text-color-white); /* White text initially */
+    font-weight: 300;
+    transition: color 0.3s ease;
+  }
+  
+  .navbar .nav-link:hover {
+    text-decoration: underline; /* Underline effect on hover */
+  }
+  
+  /* Scrolled Navbar State */
+  .navbar.scrolled {
+    background-color: var(--scroll-bg-color); /* White background on scroll */
+    color: var(--text-color-black); /* Black text on scroll */
+  }
+  
+  .navbar.scrolled .navbar-brand, 
+  .navbar.scrolled .nav-link {
+    color: var(--text-color-white); /* Black text on scroll */
+  }
+  /* Navbar Styles */
+.navbar {
+    background-color: var(--navbar-bg-color); /* Gray background initially */
+    color: var(--text-color-white); /* White text initially */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex; /* Ensures consistent alignment */
+    align-items: center; /* Vertically center all elements */
+    height: 70px; /* Set consistent height for navbar */
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .navbar .navbar-brand, 
+  .navbar .nav-link {
+    color: var(--text-color-white); /* White text initially */
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  /* Scrolled Navbar State */
+  .navbar.scrolled {
+    background-color: var(--scroll-bg-color); /* White background on scroll */
+    color: var(--text-color-black); /* Black text for all elements */
+  }
+  
+  .navbar.scrolled .navbar-brand, 
+  .navbar.scrolled .nav-link {
+    color: var(--text-color-black); /* Black text for both TrackFit and links */
+  }
+  
+  .navbar .nav-link:hover {
+    text-decoration: underline; /* Underline effect on hover */
+  }
+  /* General Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* About Section */
+  .about-title {
+    font-size: 2.8rem; /* Large font size for About Us */
+    font-weight: 700;
+    color: #EF476F; /* Vibrant color for About Us */
+    margin-bottom: 15px;
+  }
+  
+  .about-subtitle {
+    font-size: 2.2rem; /* Subtitle font size */
+    font-weight: 600;
+    color: #F0567D; /* Subtle contrasting color for subtitle */
+    margin-bottom: 20px;
+  }
+  
+  .about-description {
+    font-size: 1.1rem; /* Regular font size for body text */
+    color: #280003; /* Dark color for the description */
+    line-height: 1.8; /* Proper spacing for readability */
+    text-align: justify; /* Justified text for better alignment */
+    margin-bottom: 20px;
+  }
+  
+  /* Image Styling */
+  #about-image {
+    width: 100%; /* Responsive for all screen sizes */
+    max-width: 500px; /* Limit the maximum width of the image */
+    border-radius: 10px; /* Smooth corners */
+    background-color: transparency;
+    object-fit:fill; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-inline: auto;
+    position: relative;
+  isolation: isolate;
+  position: absolute;
+  width: 100%; /* Responsive for all screen sizes */
+  max-width: 500px; /* Limit the maximum width of the image */
+  border-radius: 10px; /* Smooth corners */
+  
+position: absolute;
+margin-top: 10px;
+content: "";
+top: 50%;
+left: 50%;
+transform: translate(-75%, -50%);
+width: calc(100% - 5rem);
+aspect-ratio: 1;
+background-image: var(--gradient-2);
+
+z-index: -1;
+  z-index: -1;
+  }
+  
+  /* Container and Layout Styling */
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .row {
+    display: flex;
+    flex-direction: column; /* Stacks content vertically on smaller screens */
+    justify-content: center;
+    align-items: center;
+  }
+  
+  @media (min-width: 768px) {
+    .row {
+      flex-direction: row; /* Horizontal layout on larger screens */
+      align-items: flex-start; /* Align items to the top */
+    }
+    .col-md-6:first-child {
+      text-align: left; /* Align text to the left on larger screens */
+    }
+    .col-md-6:last-child {
+      text-align: right; /* Align the image container to the right */
+    }
+  }
+  /* Workout Selector Boxes */
+.workout {
+  background-color: #ffffff; /* Default background color */
+  border-radius: 10px; /* Smooth corners for boxes */
+  padding: 20px; /* Padding within each box */
+  margin: 15px; /* Spacing between boxes */
+  width: 300px; /* Fixed width for a consistent layout */
+  height: auto; /* Automatically adjusts height */
+  position: relative; /* To position icons inside the box */
+  transition: background-color 0.3s ease, transform 0.3s ease; /* Smooth hover effect */
+}
+
+/* Hover Effect */
+.workout:hover {
+  background-color: #EDE7EA; /* Highlighted background color on hover */
+  transform: translateY(-5px); /* Subtle lift effect on hover */
+}
+
+/* Heading in Workout Box */
+.workout h1 {
+  font-size: 1.5rem; /* Font size for workout titles */
+  font-weight: bold;
+  color: #280003; /* Title color */
+  margin-bottom: 10px;
+}
+
+/* Paragraph in Workout Box */
+.workout p {
+  font-size: 1rem; /* Font size for the description */
+  color: #6E6E72; /* Description text color */
+  margin-bottom: 30px; /* Space between text and icon */
+}
+
+/* Link and Icon in Workout Box */
+.menu-item-link {
+  display: inline-flex;
+  align-items: center;
+  font-size: 1rem;
+  color: #FF6B6B; /* Text color for link */
+  text-decoration: none;
+  position: absolute;
+  bottom: 10px; /* Aligns icon at the bottom */
+  right: 10px; /* Aligns icon at the right */
+  transition: color 0.3s ease; /* Smooth hover effect for link */
+}
+
+.menu-item-link:hover {
+  color: #D9534F; /* Darker red on hover */
+}
+
+.menu-item-link svg {
+  margin-left: 5px; /* Space between text and arrow icon */
+}
+.workout_heading{
+  font-weight: bold;
+  font-size: 3rem;
+  line-height:3rem;
+}
+/* General Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #FFFFFF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.contact-container {
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+}
+
+.contact-title {
+  font-size: 2.5rem;
+  color: #280003; /* Dark Maroon */
+  margin-bottom: 10px;
+}
+
+.contact-subtitle {
+  font-size: 1rem;
+  color: #6E6E72; /* Neutral Gray */
+  margin-bottom: 30px;
+}
+
+/* Contact Form */
+.contact-form {
+  background-color: #F9F9F9;
+  padding: 20px;
+  border: 1px solid #6E6E72;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.contact-form .form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.contact-form label {
+  font-weight: bold;
+  color: #280003; /* Dark Maroon for labels */
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #6E6E72;
+  border-radius: 5px;
+  font-size: 1rem;
+  margin-top: 5px;
+  color: #280003;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #EF476F;
+  outline: none;
+}
+
+.contact-button {
+  background-color: #F0567D;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-button:hover {
+  background-color: #EF476F; /* Bright pink hover effect */
+}
+
+/* Map Container */
+.map-container {
+  margin-top: 20px;
+}
+
+.map-container h2 {
+  font-size: 1.5rem;
+  color: #280003;
+  margin-bottom: 15px;
+}
+.container{
+  height: 80vh;
+  width: 100vw;
+}
+.matt{
+width: 100vw;
+
+}
+.image{
+height: 600px;
+width :100px;
+margin-left:15px;
+}

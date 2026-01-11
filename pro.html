@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Fitness Tracker</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous"/>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="pro.css"/>
+</head>
+<body>
+  <div class="container-fluid">
+    <div class="row">
+    <nav  class="navbar navbar-expand-lg navbar-light bg-dark col-12 mt-0">
+        <a class="navbar-brand text-white" href="#">Track<span>Fit</span></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ml-auto ">
+            <a class="nav-link active text-white" href="#home">
+              Home
+              <span class="sr-only">(current)</span>
+            </a>
+            <a class="nav-link active text-white" href="#about">
+                About
+                <span class="sr-only text-white">(current)</span>
+              </a>
+              <a class="nav-link active text-white" href="#workout">
+                Workouts            <span class="sr-only">(current)</span>
+              </a>
+              <a class="nav-link active text-white" href="track.html">
+                Track
+                <span class="sr-only">(current)</span>
+              </a>
+              <a class="nav-link active text-white" href="#contact">
+               Contact
+                <span class="sr-only">(current)</span>
+              </a>
+             
+          </div>
+        </div>
+      </nav>
+      <div id="home" class="background_home bg-secondary d-flex flex-column justify-content-center text-center col-12">
+      <div  >
+        <h1 class="home_heading">Stay Fit, Stay Ahead.</h1>
+        <p class="tag_line">Your ultimate online fitness tracker.</p>
+        <div class=" d-flex justify-content-center flex-row">
+        <button class="buttons-right">Explore</button>
+        <a href="login.html">
+        <button class="buttons-left" >Login</button>
+      </a>
+    </div>
+        </div>
+      </div>
+        <!-- About Section --><div id="about" class="col-12 ">
+        <div class="container my-5">
+          <div class="matt row align-items-center">
+              <!-- Left Side - Text -->
+              <div class=" col-md-6">
+                  <h2 class="about-title">About TrackFit</h2>
+                  <h4 class="about-subtitle">Your Ultimate Fitness Companion</h4>
+                  <p class="about-description">
+                      At TrackFit, we believe that fitness should be accessible, trackable, and motivating for everyone.
+                      Whether you’re a beginner or an experienced athlete, our platform helps you set goals, track progress,
+                      and stay committed to your fitness journey.
+                      <br/>
+                      TrackFit empowers users by providing a seamless, data-driven fitness tracking experience. With personalized workout logging, smart analytics, and intuitive goal-setting, it helps users optimize their fitness journey. The sleek, modern interface ensures effortless navigation, while seamless accessibility allows tracking from any device. 
+
+                  </p>
+              </div>
+  
+              <!-- Right Side - Image -->
+              <div class="col-md-6 text-center ">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNr6EJUAra4YVaM0Quz9dnbAmSJp3fUr2qOQ&s" alt="About TrackFit" class="image img-fluid" id="about-image">
+              </div>
+          </div>
+      </div>
+    </div>
+  <div id="workout">
+    <div>
+      <h1 class="workout_heading">Which workout you want to <br>do today ?</h1>
+      <div class="d-flex flex-row justify-content-center">
+        <div class="workout">
+          <h1>Cardio Strength</h1>
+          <p>Full Body workout with cardio
+          </p>
+          <a href="cardio.html" class="menu-item-link">
+            View All
+            <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right-short" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+              <path
+                fill-rule="evenodd"
+                d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+              />
+            </svg>
+          </a>
+        </div>
+        <div class="workout">
+          <h1>Weight Training</h1>
+          <p>Build Muscle Strength
+          </p>
+          <a href="wt.html" class="menu-item-link">
+            View All
+            <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right-short" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+              <path
+                fill-rule="evenodd"
+                d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+              />
+            </svg>
+          </a>
+        </div>
+        <div class="workout">
+          <h1>Yoga for Flexibility</h1>
+          <p>Improve flexibility and relax</p>
+          <a href="yoga.html" class="menu-item-link">
+            View All
+            <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right-short" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+              <path
+                fill-rule="evenodd"
+                d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+              />
+            </svg>
+        
+          </a>
+        </div>
+      </div>
+      <div class="d-flex flex-row justify-content-center">
+        <div class="workout">
+          <h1>HIIT</h1>
+          <p>Short bursts of intense exercise
+          </p>
+          <a href="hiit.html" class="menu-item-link">
+            View All
+            <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right-short" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+              <path
+                fill-rule="evenodd"
+                d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+              />
+            </svg>
+          </a>
+        </div>
+        <div class="workout">
+          <h1>Personal Training</h1>
+          <p>Customized workout plans
+          </p>
+          <a href="pt.html" class="menu-item-link">
+            View All
+            <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right-short" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+              <path
+                fill-rule="evenodd"
+                d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+              />
+            </svg>
+          </a>
+        </div>
+        <div class="workout">
+          <h1>Group Fitness Classes</h1>
+          <p>Stay motivated and have fun
+          </p>
+          <a href="gfc.html" class="menu-item-link">
+            View All
+            <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right-short" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+              <path
+                fill-rule="evenodd"
+                d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="d-flex flex-row justify-content-center">
+        <div class="workout">
+          <h1>Boxing Training</h1>
+          <p>Enhance agility and stamina
+          </p>
+          <a href="bt.html" class="menu-item-link">
+            View All
+            <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right-short" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+              <path
+                fill-rule="evenodd"
+                d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+              />
+            </svg>
+          </a>
+        </div>
+        <div class="workout">
+          <h1>Pilates Core Workout</h1>
+          <p>Strengthen your core
+          </p>
+          <a href="pilates.html" class="menu-item-link">
+            View All
+            <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right-short" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+              <path
+                fill-rule="evenodd"
+                d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+              />
+            </svg>
+          </a>
+        </div>
+        <div class="workout">
+          <h1>Spin Class</h1>
+          <p>High-energy cycling sessions
+          </p>
+          <a href="s.html" class="menu-item-link">
+            View All
+            <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right-short" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+              <path
+                fill-rule="evenodd"
+                d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="contact-container col-12 mt-4" id="contact">
+    <h1 class="contact-title">Get in Touch</h1>
+    <p class="contact-subtitle">We'd love to hear from you! Use the form below to send us a message or find us on the map.</p>
+
+    <!-- Contact Form -->
+    <form class="contact-form" action="#" method="POST">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+      </div>
+      <button type="submit" class="contact-button">Send Message</button>
+    </form>
+
+    <!-- Embedded Map -->
+    <div class="map-container mb-3">
+      <h2>Our Location</h2>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d243646.1833175281!2d80.55059336564102!3d16.50617499240827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a35ef23bfb4e3b3%3A0x4816d405bc9b285!2sVijayawada%2C%20Andhra%20Pradesh%2C%20India!5e0!3m2!1sen!2sin!4v1689517479728!5m2!1sen!2sin"
+        width="100%"
+        height="400"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  
+</div>
+</div>
+      <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+      <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+      <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+      <script src="pro.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7-Day Boxing Training Plan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="bt.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <h1>7-Day Boxing Training Plan</h1>
+    <p>Enhance your agility, stamina, and power with this guided boxing routine!</p>
+  </header>
+
+  <!-- Navigation Tabs for Days -->
+  <nav class="tabs">
+    <button class="tab active" data-day="1">Day 1</button>
+    <button class="tab locked" data-day="2" disabled>Day 2</button>
+    <button class="tab locked" data-day="3" disabled>Day 3</button>
+    <button class="tab locked" data-day="4" disabled>Day 4</button>
+    <button class="tab locked" data-day="5" disabled>Day 5</button>
+    <button class="tab locked" data-day="6" disabled>Day 6</button>
+    <button class="tab locked" data-day="7" disabled>Day 7</button>
+  </nav>
+
+  <!-- Workout Content -->
+  <section id="workout-content" class="workout-content">
+    <!-- Day 1 Content -->
+    <div class="workout-day active" data-day="1">
+      <h2 class="day-heading">Day 1: Basic Boxing Drills</h2>
+      <p class="day-description">Learn the fundamentals with basic boxing drills to build your foundation.</p>
+      <ul class="key-exercises">
+        <li>Jab and Cross</li>
+        <li>Shadow Boxing</li>
+        <li>Basic Footwork</li>
+      </ul>
+      <iframe id="video-day-1" width="560" height="315" src="https://www.youtube.com/embed/sample1?" frameborder="0" allowfullscreen></iframe>
+      <div><button onclick="goBack()" class="back-button">Back to Workouts</button></div>
+    </div>
+
+    <!-- Day 2 Content -->
+    <div class="workout-day" data-day="2">
+      <h2 class="day-heading">Day 2: Defense Techniques</h2>
+      <p class="day-description">Strengthen your defense with blocking and evasion techniques.</p>
+      <ul class="key-exercises">
+        <li>Slip Punches</li>
+        <li>Block and Counter</li>
+        <li>Duck and Weave</li>
+      </ul>
+      <iframe id="video-day-2" width="560" height="315" src="https://www.youtube.com/embed/GQnhHhVVVyI" frameborder="0" allowfullscreen></iframe>
+      <div><button onclick="goBack()" class="back-button">Back to Workouts</button></div>
+    </div>
+
+    <!-- Add similar divs for Day 3 to Day 7 -->
+    <div class="workout-day" data-day="3">
+      <h2 class="day-heading">Day 3: Combo Punches</h2>
+      <p class="day-description">Improve your combinations with focused drills on punching sequences.</p>
+      <ul class="key-exercises">
+        <li>1-2-3 Combo (Jab, Cross, Hook)</li>
+        <li>Uppercut and Jab</li>
+        <li>Combination Shadowboxing</li>
+      </ul>
+      <iframe id="video-day-3" width="560" height="315" src="https://www.youtube.com/embed/Ocii2spoGIQ" frameborder="0" allowfullscreen></iframe>
+      <div><button onclick="goBack()" class="back-button">Back to Workouts</button></div>
+    </div>
+  </section>
+
+  <script src="bt.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detailed Analysis</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="ana.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+  <div class="analysis-container">
+    <h1 class="analysis-title">Your Daily Health Analysis</h1>
+
+    <!-- 5 Summary Boxes -->
+    <div class="summary-boxes">
+      <div class="box">
+        <i class="icon fas fa-ruler-vertical"></i>
+        <h2>Height</h2>
+        <p id="height-box">Loading...</p>
+      </div>
+      <div class="box">
+        <i class="icon fas fa-weight"></i>
+        <h2>Weight</h2>
+        <p id="weight-box">Loading...</p>
+      </div>
+      <div class="box">
+        <i class="icon fas fa-heartbeat"></i>
+        <h2>Blood Pressure</h2>
+        <p id="bp-box">Loading...</p>
+      </div>
+      <div class="box">
+        <i class="icon fas fa-shoe-prints"></i>
+        <h2>Step Count</h2>
+        <p id="steps-box">Loading...</p>
+      </div>
+      <div class="box">
+        <i class="icon fas fa-heart"></i>
+        <h2>Heart Rate</h2>
+        <p id="heart-rate-box">Loading...</p>
+      </div>
+    </div>
+
+    <!-- BMI and Goal Analysis -->
+    <div class="goal-analysis">
+      <h2>Analysis</h2>
+      <p id="bmi-box">BMI: Calculating...</p>
+      <p id="body-fat-box">Body Fat: Calculating...</p>
+      <p id="goal-analysis-text">Analyzing your data...</p>
+      <p id="motivation-line">You're doing great! Stay consistent!</p>
+    </div>
+
+    <!-- Weekly Progress Charts -->
+    <div class="charts">
+      <h2>Weekly Progress Charts</h2>
+      <div class="chart-wrapper">
+        <canvas id="step-chart"></canvas>
+      </div>
+      <div class="chart-wrapper">
+        <canvas id="glucose-chart"></canvas>
+      </div>
+      <div class="chart-wrapper">
+        <canvas id="body-fat-chart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script src="ana.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>

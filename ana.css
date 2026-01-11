@@ -1,0 +1,88 @@
+/* General Page Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+  }
+  
+  .analysis-container {
+    max-width: 1200px;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .analysis-title {
+    font-size: 2rem;
+    color: #280003;
+    margin-bottom: 20px;
+  }
+  
+  /* Summary Boxes */
+  .summary-boxes {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+  }
+  
+  .box {
+    flex: 1;
+    background-color: #F9F9F9;
+    border: 2px solid #6E6E72;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .box h2 {
+    color: #280003;
+    margin-top: 10px;
+  }
+  
+  .box p {
+    color: #EF476F;
+    font-size: 1.2rem;
+  }
+  
+  .icon {
+    font-size: 2rem;
+    color: #F0567D;
+  }
+  
+  /* Goal and Analysis Section */
+  .goal-analysis {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #F9F9F9;
+    border-radius: 8px;
+    border: 2px solid #6E6E72;
+  }
+  
+  .goal-analysis p {
+    margin: 5px 0;
+    font-size: 1.2rem;
+  }
+  
+  .motivation {
+    color: #F0567D;
+    font-style: italic;
+    margin-top: 10px;
+  }
+  
+  /* Charts */
+  .charts {
+    margin-top: 30px;
+  }
+  
+  .chart-wrapper {
+    margin-bottom: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  

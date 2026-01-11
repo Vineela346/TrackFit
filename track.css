@@ -1,0 +1,100 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FFFFFF; /* White background for the page */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .track-container {
+    max-width: 1200px;
+    width: 100%;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+  }
+  
+  .track-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #280003; /* Dark maroon for title */
+  }
+  
+  /* Form */
+  form {
+    margin-bottom: 20px;
+  }
+  
+  .form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  form label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #280003; /* Dark maroon for labels */
+  }
+  
+  form input, form select {
+    padding: 10px;
+    border: 1px solid #6E6E72; /* Neutral gray border */
+    border-radius: 5px;
+    font-size: 1rem;
+    background-color: #FFFFFF; /* White background */
+    color: #280003; /* Text in dark maroon */
+  }
+  
+  form input:focus, form select:focus {
+    border-color: #EF476F; /* Bright pink for focused inputs */
+    outline: none;
+  }
+  
+  .submit-button {
+    background-color: #F0567D; /* Bright pink for button */
+    color: #FFFFFF; /* White text */
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .submit-button:hover {
+    background-color: #EF476F; /* Slightly darker hover effect */
+  }
+  
+  /* Previous Data Table */
+  .data-output {
+    margin-top: 20px;
+  }
+  
+  .data-output table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .data-output th, .data-output td {
+    border: 1px solid #6E6E72; /* Gray borders */
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .data-output th {
+    background-color: #280003; /* Dark maroon for headers */
+    color: #FFFFFF; /* White text */
+  }
+  
+  .data-output td {
+    background-color: #F9F9F9; /* Light gray for table cells */
+    color: #280003; /* Text in dark maroon */
+  }
+  

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7-Day Yoga Plan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="yoga.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <h1>7-Day Yoga Plan</h1>
+    <p>Find balance, strength, and tranquility with this daily yoga guide.</p>
+  </header>
+
+  <!-- Navigation Tabs for Days -->
+  <nav class="tabs">
+    <button class="tab active" data-day="1">Day 1</button>
+    <button class="tab locked" data-day="2" disabled>Day 2</button>
+    <button class="tab locked" data-day="3" disabled>Day 3</button>
+    <button class="tab locked" data-day="4" disabled>Day 4</button>
+    <button class="tab locked" data-day="5" disabled>Day 5</button>
+    <button class="tab locked" data-day="6" disabled>Day 6</button>
+    <button class="tab locked" data-day="7" disabled>Day 7</button>
+  </nav>
+
+  <!-- Workout Content -->
+  <section id="workout-content" class="workout-content">
+    <!-- Day 1 Content -->
+    <div class="workout-day active" data-day="1">
+      <h2 class="day-heading">Day 1: Ground and Center</h2>
+      <p class="day-description">Root yourself in the present with foundational poses that focus on grounding and balance.</p>
+      <ul class="key-poses">
+        <li>Mountain Pose (Tadasana)</li>
+        <li>Warrior II</li>
+        <li>Child's Pose</li>
+      </ul>
+      <iframe id="video-day-1" width="560" height="315" src="https://www.youtube.com/embed/rgeTSarKZ8c" frameborder="0" allowfullscreen></iframe>
+      <div><button onclick="goBack()" class="back-button">Back to Workouts</button></div>
+    </div>
+
+    <!-- Similar structure for Day 2 to Day 7 -->
+    <div class="workout-day" data-day="2">
+      <h2 class="day-heading">Day 2: Core Awakening</h2>
+      <p class="day-description">Engage your core with strength-building poses to support your daily practice.</p>
+      <ul class="key-poses">
+        <li>Boat Pose (Navasana)</li>
+        <li>Plank</li>
+        <li>Dolphin Pose</li>
+      </ul>
+      <iframe id="video-day-2" width="560" height="315" src="https://www.youtube.com/embed/kpJlQPpOWTM" frameborder="0" allowfullscreen></iframe>
+      <div><button onclick="goBack()" class="back-button">Back to Workouts</button></div>
+    </div>
+
+    <!-- Add similar divs for Day 3 to Day 7 -->
+  </section>
+
+  <script src="yoga.js"></script>
+</body>
+</html>

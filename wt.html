@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7-Day Weight Training Plan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="wt.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <h1>7-Day Weight Training Plan</h1>
+    <p>Build muscle, strength, and endurance with this guided weight training plan!</p>
+  </header>
+
+  <!-- Navigation Tabs for Days -->
+  <nav class="tabs">
+    <button class="tab active" data-day="1">Day 1</button>
+    <button class="tab locked" data-day="2" disabled>Day 2</button>
+    <button class="tab locked" data-day="3" disabled>Day 3</button>
+    <button class="tab locked" data-day="4" disabled>Day 4</button>
+    <button class="tab locked" data-day="5" disabled>Day 5</button>
+    <button class="tab locked" data-day="6" disabled>Day 6</button>
+    <button class="tab locked" data-day="7" disabled>Day 7</button>
+  </nav>
+
+  <!-- Workout Content -->
+  <section id="workout-content" class="workout-content">
+    <!-- Day 1 Content -->
+    <div class="workout-day active" data-day="1">
+      <h2 class="day-heading">Day 1: Upper Body Strength</h2>
+      <p class="day-description">Focus on building upper body strength with compound movements like bench presses and rows.</p>
+      <ul class="key-exercises">
+        <li>Bench Press</li>
+        <li>Bent-Over Rows</li>
+        <li>Overhead Press</li>
+      </ul>
+      <iframe id="video-day-1" width="560" height="315" src="https://www.youtube.com/embed/SZaggsg2zUY" frameborder="0" allowfullscreen></iframe>
+      <div><button onclick="goBack()" class="back-button">Back to Workouts</button></div>
+    </div>
+
+    <!-- Day 2 Content -->
+    <div class="workout-day" data-day="2">
+      <h2 class="day-heading">Day 2: Lower Body Power</h2>
+      <p class="day-description">Strengthen your legs with squats, lunges, and deadlifts.</p>
+      <ul class="key-exercises">
+        <li>Back Squats</li>
+        <li>Deadlifts</li>
+        <li>Walking Lunges</li>
+      </ul>
+      <iframe id="video-day-2" width="560" height="315" src="https://www.youtube.com/embed/u6Lz9Okacn8" frameborder="0" allowfullscreen></iframe>
+      <div><button onclick="goBack()" class="back-button">Back to Workouts</button></div>
+    </div>
+
+    <!-- Add similar divs for Day 3 to Day 7 -->
+    <div class="workout-day" data-day="3">
+      <h2 class="day-heading">Day 3: Core Stability</h2>
+      <p class="day-description">Enhance your core strength with planks, twists, and weighted sit-ups.</p>
+      <ul class="key-exercises">
+        <li>Weighted Planks</li>
+        <li>Russian Twists</li>
+        <li>Weighted Sit-Ups</li>
+      </ul>
+      <iframe id="video-day-3" width="560" height="315" src="https://www.youtube.com/embed/b9RUo4qeIDs" frameborder="0" allowfullscreen></iframe>
+      <div><button onclick="goBack()" class="back-button">Back to Workouts</button></div>
+    </div>
+  </section>
+
+  <script src="wt.js"></script>
+</body>
+</html>
